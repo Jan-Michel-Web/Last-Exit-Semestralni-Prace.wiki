@@ -1,0 +1,1 @@
+**Last Exit** | semestrálna práca | tím: Ján Michel, Manuel Pokraj, Marek Jalowiczor, Maksim Kucherov | 2026
